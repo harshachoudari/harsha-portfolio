@@ -1,0 +1,11 @@
+# ==============================================================================
+# ROBOTS.TXT - Ch. Sree Harsha Personal Portfolio
+# ==============================================================================
+
+User-agent: *
+Allow: /
+
+# Sitemap Location:
+# Replace "YOUR-FREE-URL" with your real free website URL once deployed
+# Example: Sitemap: https://your-project-name.pages.dev/sitemap.xml
+Sitemap: https://YOUR-FREE-URL/sitemap.xml
